@@ -57,6 +57,7 @@ An event raised when Launchbuddy closes. Most likely used to save things.
 ### OnClientStatusChanged(object sender, ClientStatusEventArgs e):
 
 An event raised when any of the accounts clients changes its state. To keep track of which client changed to what. Interesting information (client id, status) is provided in ClientStatusEventArgs.
+For further information about the clientstatus see: https://github.com/TheCheatsrichter/Gw2LBPluginTemplates/wiki/Launchbuddy-Client-Status-Diagram
 
 ## UI
 
