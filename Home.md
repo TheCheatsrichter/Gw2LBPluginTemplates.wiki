@@ -63,5 +63,5 @@ For further information about the clientstatus see: https://github.com/TheCheats
 
 ### TabItem UIContent:
 
-The TabItem which will be attached to the Launchbuddy TabItem view in the main left corner. Return null if you don't want your plugin to show any UI at all.
+The TabItem which will be attached to the Launchbuddy TabCollection in the main left corner. Return null if you don't want your plugin to show any UI at all.
 
